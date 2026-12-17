@@ -1,8 +1,6 @@
-# DeltaMesh
+# ⚡ DeltaMesh
 
 <div align="center">
-
-![DeltaMesh Banner](https://raw.githubusercontent.com/jeyfreck/Deltamesh/main/frontend/public/vite.svg)
 
 **High-Throughput, Local-First Collaborative Synchronization Engine**  
 *Powered by Rust, Hybrid Logical Clocks, Conflict-Free Replicated Data Types (CRDTs), and Binary Protobuf Streaming.*
